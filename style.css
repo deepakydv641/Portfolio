@@ -6,17 +6,17 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg:           #f8fafc;
-  --bg-alt:       #eef2f6;
-  --surface:      rgba(255,255,255,0.94);
+  --bg:           #ffffff;
+  --bg-alt:       #fff7ed;
+  --surface:      rgba(255,255,255,0.96);
   --surface-h:    #ffffff;
-  --border:       rgba(15,23,42,0.1);
-  --border-h:     rgba(37,99,235,0.45);
-  --cyan:         #2563eb;
-  --cyan-dim:     rgba(37,99,235,0.1);
-  --cyan-glow:    rgba(37,99,235,0.2);
-  --purple:       #0d9488;
-  --purple-dim:   rgba(13,148,136,0.12);
+  --border:       rgba(234,88,12,0.14);
+  --border-h:     rgba(234,88,12,0.5);
+  --cyan:         #ea580c;
+  --cyan-dim:     rgba(234,88,12,0.1);
+  --cyan-glow:    rgba(234,88,12,0.22);
+  --purple:       #f97316;
+  --purple-dim:   rgba(249,115,22,0.12);
   --text:         #0f172a;
   --text-dim:     #334155;
   --text-muted:   #64748b;
